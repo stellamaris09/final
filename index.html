@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Mara Taber</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Shared external stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="wrapper">
+        <!-- Header and navigation: shared by all pages -->
+        <header>
+            <a class="site-name" href="index.html">MARA TABER</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="index.html#work">Work</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="about.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Assignment 6: Cycle2 hero slideshow -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="cycle-slideshow" data-cycle-fx="fade"
+                 data-cycle-timeout="4500" data-cycle-speed="1000"
+                 data-cycle-prev="#slide-prev" data-cycle-next="#slide-next"
+                 data-cycle-pause-on-hover="true" data-cycle-auto-height="false">
+                <img src="images/hero.jpg" alt="A fortress built into a rocky mountainside, surrounded by mist">
+                <img src="images/matte_painting.jpg" alt="A blue futuristic city with a tall central spire under pink clouds">
+                <img src="images/art_direction.jpg" alt="A figure in red stands in a luminous hall with towering green columns">
+            </div>
+            <div class="slide-controls" role="group" aria-label="Slideshow controls" hidden>
+                <button type="button" id="slide-prev">Previous</button>
+                <button type="button" id="slide-pause">Pause</button>
+                <button type="button" id="slide-next">Next</button>
+            </div>
+            <div class="hero-text">
+                <h1 id="hero-title">Portfolio</h1>
+                <p>Art Direction | Visual Effects | Digital Art</p>
+            </div>
+        </section>
+
+        <!-- Portfolio gallery -->
+        <main id="main-content">
+            <section id="work" aria-labelledby="work-title">
+                <h2 class="section-title" id="work-title">Selected Work</h2>
+                <p class="intro">Exploring the intersection of art, technology and cinematic storytelling.</p>
+                <div class="portfolio">
+                <article class="project">
+                    <a href="matte-painting.html">
+                        <img src="images/matte_painting.jpg" alt="A blue futuristic city with a tall central spire under pink clouds">
+                        <h3>Matte Painting</h3>
+                        <p>Game Environments &amp; Film Set Extensions</p>
+                    </a>
+                </article>
+                <article class="project">
+                    <a href="sculpting.html">
+                        <img src="images/sculpting_zbrush.jpg" alt="A gray sculpted fantasy creature with horns, spikes and a heavily armored body">
+                        <h3>3D Sculpting</h3>
+                        <p>ZBrush &amp; Creature Design</p>
+                    </a>
+                </article>
+                <article class="project">
+                    <a href="motion-graphics.html">
+                        <img src="images/motiongraphics.jpg" alt="A polished gold sculptural form with circular cutouts against a dark background">
+                        <h3>Motion Graphics</h3>
+                        <p>Title Design &amp; Cinematic Motion</p>
+                    </a>
+                </article>
+                <article class="project">
+                    <a href="virtual-production.html">
+                        <img src="images/virtual_production.jpg" alt="A studio camera faces a large LED screen showing a sunlit forest">
+                        <h3>Virtual Production</h3>
+                        <p>Camera Tracking &amp; Real-Time Environments</p>
+                    </a>
+                </article>
+                <article class="project">
+                    <a href="photography.html">
+                        <img src="images/fashion_photographers.jpg" alt="A model poses in a textured gray gown with a long train against a dark backdrop">
+                        <h3>Photography</h3>
+                        <p>Analog Photography &amp; Retouching</p>
+                    </a>
+                </article>
+                <article class="project">
+                    <a href="art-direction.html">
+                        <img src="images/art_direction.jpg" alt="A figure in red stands in a luminous hall with towering green columns">
+                        <h3>Art Direction</h3>
+                        <p>Period Design &amp; Visual Development</p>
+                    </a>
+                </article>
+                </div>
+            <p class="placeholder-note">Portfolio imagery is temporary placeholder artwork used for this website design project.</p>
+            </section>
+        </main>
+
+        <section class="about">
+            <h2 class="section-title">About</h2>
+            <p>I am a multidisciplinary visual artist with a background in art direction, photography and digital imaging.</p>
+            <a class="text-link" href="about.html">About me &rarr;</a>
+        </section>
+
+        <section class="contact">
+            <h2 class="section-title">Contact</h2>
+            <p>Available for creative projects and collaborations.</p>
+            <a class="text-link" href="about.html#contact">Contact &rarr;</a>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Mara Taber | Creative Portfolio</p>
+        </footer>
+    </div>
+    <!-- Assignment 6: slideshow dependencies (jQuery first) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.cycle2/2.1.6/jquery.cycle2.min.js"></script>
+    <script src="js/slideshow.js"></script>
+</body>
+</html>
